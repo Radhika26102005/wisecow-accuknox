@@ -1,0 +1,21 @@
+# Logs and temporary runtime artifacts
+logs/
+*.log
+response
+
+# TLS certificates and keys (never commit private keys)
+*.crt
+*.key
+*.pem
+k8s/tls-secret.yaml
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
